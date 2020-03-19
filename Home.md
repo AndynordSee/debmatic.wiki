@@ -4,7 +4,7 @@ Welcome to the debmatic wiki!
 * Administration
   * [Installation](1)
   * [Update](1)
-  * [Backup]((1)
+  * [Backup](1)
   * [Firewall](1)
   * [Passwort Schutz einrichten](1)
   * [Sicherheits-Hinweise](1)
